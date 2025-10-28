@@ -1,0 +1,6 @@
+﻿<ul>
+    @foreach (var altKategori in Model)
+    {
+        <li><a class="dropdown-item" href="/Categories/Index/@altKategori.Id">@altKategori.Name</a></li>
+    }
+</ul>
